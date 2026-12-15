@@ -1,0 +1,6 @@
+{
+  "name": "Naresh Smart Agri AI",
+  "description": "Smart agricultural workspace with AI crop diagnosis, irrigation calculator, weather field notes, crop price tracker, voice farmer assistant, and dairy & poultry management.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
